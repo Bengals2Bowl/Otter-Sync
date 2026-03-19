@@ -1,0 +1,10 @@
+{
+  "id": "otter-sync",
+  "name": "Otter Sync",
+  "version": "1.0.0",
+  "minAppVersion": "0.15.0",
+  "description": "Import Otter.ai transcripts and summaries into your Obsidian vault.",
+  "author": "You",
+  "authorUrl": "",
+  "isDesktopOnly": true
+}
